@@ -1,38 +1,51 @@
-.App {
+:root {
+  --primary-green: #2d6a4f;
+  --dark-green: #1b4332;
+  --bg-creme: #fcfaf5;
+  --gold: #c4a47c;
+}
+
+body { margin: 0; font-family: 'Segoe UI', sans-serif; background: #fff; }
+
+/* Navbar */
+.navbar {
+  background-color: var(--primary-green);
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.nav-logo { font-weight: bold; cursor: pointer; display: flex; gap: 10px; }
+.nav-links span { margin-left: 20px; cursor: pointer; font-size: 0.9rem; }
+
+/* Hero */
+.hero {
+  background-color: var(--dark-green);
+  color: white;
   text-align: center;
+  padding: 60px 20px;
 }
+.hero h1 { font-size: 2.5rem; margin: 20px 0; }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Grilles et Cartes */
+.container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+.card {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 25px;
+  border: 1px solid #eee;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+/* Auth Pages (Login/Register) */
+.auth-screen { background: var(--bg-creme); min-height: 80vh; display: flex; justify-content: center; align-items: center; }
+.auth-card { background: white; padding: 40px; border-radius: 15px; width: 100%; max-width: 400px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+.auth-icon { background: var(--primary-green); color: white; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; }
+.auth-input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box; }
+.btn-green { background: var(--primary-green); color: white; width: 100%; padding: 12px; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; margin-top: 10px; }
